@@ -31,6 +31,6 @@
         "hexo-theme-next": "^8.29.1"
     },
     "devDependencies": {
-        "https-proxy-agent": "^9.1.0"
+        "https-proxy-agent": "^9.1.2"
     }
 }
